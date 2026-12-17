@@ -50,9 +50,7 @@ The best place to see what I build is my [**portfolio**](https://lorenzoperassi.
 - **NASA Space Apps Challenge 2026** — Galactic Problem Solver
 - **Cisco Networking Academy** — Introduction to Cybersecurity (2026)
 - **HackersGen** — AI Agents: final test and live lessons (2026)
-- **CINI / OliCyber.IT** — Territorial and National FSL certificates (2026)
-- **A.N.FO.S.** — General workplace health &amp; safety training (2025)
-- **IIS G. Vallauri** — Specific medium-risk module, D.Lgs. 81/08 (2026)
+- **CINI / OliCyber.IT** — Territorial certificate (2026)
 
 ## Projects
 
