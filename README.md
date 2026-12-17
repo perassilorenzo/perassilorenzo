@@ -21,7 +21,7 @@ I'm an **Informatics student** at <a href="http://www.vallauri.edu/public/ita/pa
 
 I founded [**Customly**](https://customly.it), a custom fashion platform combining fashion and technology, which I work on every week. I also design and prototype garments with [**CRYBU**](https://crybu.io), build websites, create video content across platforms, and collaborate with clothing brands like [**Aleyesure**](https://aleyesure.com) and [**StageStreetwear**](https://stagestreeware.it).
 
-I've worked on digital content with [**Omnia4Web**](https://omnia4web.com) and done an IT internship at [**Bertolotto Porte**](https://bertolotto.com). I've earned a [**NASA certification on remote sensing**](https://lorenzoperassi.it/assets/ARSET.pdf) ahead of taking part in the [**NASA Space Apps Challenge**](https://www.spaceappschallenge.org/2026/), I'm taking [**Harvard**'s **CS50x**](https://cs50.harvard.edu/x/), and I keep adding new courses and certifications.
+I've worked on digital content with [**Omnia4Web**](https://omnia4web.com) and done an IT internship at [**Bertolotto Porte**](https://bertolotto.com). I've earned [**Harvard**'s **CS50x**](https://cs50.harvard.edu/x/), a [**NASA certification on remote sensing**](https://lorenzoperassi.it/assets/ARSET.pdf), a **Cisco Introduction to Cybersecurity** certificate, two **HackersGen AI Agents** attestations and **OliCyber.IT / CINI** cybersecurity certificates. I took part in the [**NASA Space Apps Challenge**](https://www.spaceappschallenge.org/2026/), and I keep adding new courses and certifications.
 
 The best place to see what I build is my [**portfolio**](https://lorenzoperassi.it) — and if you have an idea, let's build it together: [perassi.lorenzo1804@gmail.com](mailto:perassi.lorenzo1804@gmail.com)
 
@@ -36,6 +36,21 @@ The best place to see what I build is my [**portfolio**](https://lorenzoperassi.
   <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Bash-111827?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
 </p>
+
+<p>
+  <code>AI Agents · MCP · RAG</code> <code>Cybersecurity</code> <code>Cloudflare Workers</code> <code>Vite + GSAP</code> <code>jQuery</code> <code>Copywriting &amp; Funnels</code>
+</p>
+
+## Certifications
+
+- **Harvard CS50x** — Introduction to Computer Science (2026)
+- **NASA ARSET** — Fundamentals of Remote Sensing (2026)
+- **NASA Space Apps Challenge 2026** — Galactic Problem Solver
+- **Cisco Networking Academy** — Introduction to Cybersecurity (2026)
+- **HackersGen** — AI Agents: final test and live lessons (2026)
+- **CINI / OliCyber.IT** — Territorial and National FSL certificates (2026)
+- **A.N.FO.S.** — General workplace health &amp; safety training (2025)
+- **IIS G. Vallauri** — Specific medium-risk module, D.Lgs. 81/08 (2026)
 
 ## Projects
 
