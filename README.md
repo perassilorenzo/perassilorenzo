@@ -19,11 +19,11 @@
 
 I'm an **Informatics student** at <a href="http://www.vallauri.edu/public/ita/pagina.asp"><strong>IIS Vallauri</strong></a>, but my work doesn't stop at code: I build projects across **technology, fashion, design, content and business** — and I'm open to collaborating with people and brands that have an interesting idea.
 
-I founded [**Customly**](https://customly.it), a custom fashion platform combining fashion and technology, which I work on every week. I also design and prototype garments with [**CRYBU**](https://crybu.io), build websites, create video content across platforms, and collaborate with clothing brands like [**Aleyesure**](https://aleyesure.com) and [**StageStreetwear**](https://stagestreeware.it).
+I founded [**Customly**](https://customly.it), a custom fashion platform combining fashion and technology, which I work on every week. I also design and prototype garments with [**CRYBU**](https://crybu.io), build websites, create video content across platforms, and collaborate with clothing brands like **Aleyesure** and **StageStreetwear**.
 
-I've worked on digital content with [**Omnia4Web**](https://omnia4web.com) and done an IT internship at [**Bertolotto Porte**](https://bertolotto.com). I've earned [**Harvard**'s **CS50x**](https://cs50.harvard.edu/x/), a [**NASA certification on remote sensing**](https://lorenzoperassi.it/assets/ARSET.pdf), a **Cisco Introduction to Cybersecurity** certificate, two **HackersGen AI Agents** attestations and **OliCyber.IT / CINI** cybersecurity certificates. I took part in the [**NASA Space Apps Challenge**](https://www.spaceappschallenge.org/2026/), and I keep adding new courses and certifications.
+I've worked on digital content with [**Omnia4Web**](https://omnia4web.com) and done an IT internship at [**Bertolotto Porte**](https://bertolotto.com). I've earned [**Harvard**'s **CS50x**](https://cs50.harvard.edu/x/), a [**NASA certification on remote sensing**](https://perassilorenzo.github.io/portfolio/assets/certifications/arset-remote-sensing.pdf), a **Cisco Introduction to Cybersecurity** certificate, two **HackersGen AI Agents** attestations and **OliCyber.IT / CINI** cybersecurity certificates. I took part in the [**NASA Space Apps Challenge**](https://www.spaceappschallenge.org/2026/), and I keep adding new courses and certifications.
 
-The best place to see what I build is my [**portfolio**](https://lorenzoperassi.it) — and if you have an idea, let's build it together: [perassi.lorenzo1804@gmail.com](mailto:perassi.lorenzo1804@gmail.com)
+The best place to see what I build is my [**portfolio**](https://perassilorenzo.github.io/portfolio/) — and if you have an idea, let's build it together: [perassi.lorenzo1804@gmail.com](mailto:perassi.lorenzo1804@gmail.com)
 
 ## Languages and Tools
 
